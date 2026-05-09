@@ -1,0 +1,24 @@
+# API keys (NUNCA subir a GitHub)
+.env
+
+# Base vectorial de Chroma (se regenera al ejecutar)
+chroma_db/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
