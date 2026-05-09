@@ -1,0 +1,10 @@
+langchain-google-genai      # Conexión con Gemini
+langchain-community         # Procesamiento de documentos
+langchain-text-splitters    # dividir documentos en chunks
+langchain-chroma            # Base vectorial
+chromadb                    # 
+langgraph
+pypdf                       # como dependencia interna que necesita PyPDFLoader.
+python-dotenv               # para cargar la API key de forma segura
+jupyter
+ipykernel
